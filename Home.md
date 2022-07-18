@@ -21,5 +21,8 @@ To meet the above mentioned Feature Requirements:
 * > /ResumeScreeningApp/data/RSAConfig.xml
 * > /ResumeScreeningApp/data/resumes/.
 * The Application will generate the output into a files namely “Result.csv” under output folder inside the above mentioned data folder: /ResumeScreeningApp/data/output/Result.csv
-[RSA_High Level Design (0.4).pdf](https://github.com/externship-sag/RSATeam1/files/9131291/RSA_High.Level.Design.0.4.pdf)
+
+### Please check the HLD design document for Component and Class Information for the application.
+
+## [RSA_High Level Design (0.4).pdf](https://github.com/externship-sag/RSATeam1/files/9131291/RSA_High.Level.Design.0.4.pdf)
 
