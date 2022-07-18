@@ -9,7 +9,7 @@ b. Key skills: Java
 c. Years of experience: Minimum 2 years
 Expected Output: “Meets eligibility criteria / Does not meet criteria ” for each screening item along with keyword values.
 
-# **# 3. Design Overview**
+# **3. Design Overview**
 To meet the above mentioned Feature Requirements:
 * The Application must be able to access the directory path, where all the resume files are stored for the screening process.
 * The Application must be able to read the resume files of PDF or Doc types.
@@ -21,3 +21,5 @@ To meet the above mentioned Feature Requirements:
 * > /ResumeScreeningApp/data/RSAConfig.xml
 * > /ResumeScreeningApp/data/resumes/.
 * The Application will generate the output into a files namely “Result.csv” under output folder inside the above mentioned data folder: /ResumeScreeningApp/data/output/Result.csv
+[RSA_High Level Design (0.4).pdf](https://github.com/externship-sag/RSATeam1/files/9131291/RSA_High.Level.Design.0.4.pdf)
+
