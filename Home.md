@@ -9,7 +9,7 @@ b. Key skills: Java
 c. Years of experience: Minimum 2 years
 Expected Output: “Meets eligibility criteria / Does not meet criteria ” for each screening item along with keyword values.
 
-**# 3. Design Overview**
+# **# 3. Design Overview**
 To meet the above mentioned Feature Requirements:
 * The Application must be able to access the directory path, where all the resume files are stored for the screening process.
 * The Application must be able to read the resume files of PDF or Doc types.
@@ -17,7 +17,7 @@ To meet the above mentioned Feature Requirements:
 * The Application must perform a search operation into the file data to check the criteria with the provided keywords and the values.
 * The Application must list all the resume file names along with the keyword values that meet the defined criteria into an output file and mark the eligible field as “yes”.
 * The Application will work with the data folder, that contains config file and resumes.
-> /ResumeScreeningApp/data
-> /ResumeScreeningApp/data/RSAConfig.xml
-> /ResumeScreeningApp/data/resumes/.
+* > /ResumeScreeningApp/data
+* > /ResumeScreeningApp/data/RSAConfig.xml
+* > /ResumeScreeningApp/data/resumes/.
 * The Application will generate the output into a files namely “Result.csv” under output folder inside the above mentioned data folder: /ResumeScreeningApp/data/output/Result.csv
